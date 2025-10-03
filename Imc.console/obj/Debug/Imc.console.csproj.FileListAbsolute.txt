@@ -1,0 +1,8 @@
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\bin\Debug\Imc.console.exe.config
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\bin\Debug\Imc.console.exe
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\bin\Debug\Imc.console.pdb
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\obj\Debug\Imc.console.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\obj\Debug\Imc.console.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\obj\Debug\Imc.console.exe
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\obj\Debug\Imc.console.pdb
+C:\Users\Usuario\Downloads\14.9\Imc\Imc.console\obj\Debug\Imc.console.exe.config

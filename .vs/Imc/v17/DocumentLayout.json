@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|c:\\users\\usuario\\downloads\\14.9\\imc\\imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|solutionrelative:imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\Imc.console\\Program.cs",
+              "RelativeDocumentMoniker": "Imc.console\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\Imc.console\\Program.cs",
+              "RelativeToolTip": "Imc.console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T02:57:17.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
