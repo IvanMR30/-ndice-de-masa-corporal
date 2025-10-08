@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Imc.Gui.MainPage"
+             Title="Índice de masa corporal"
+             Shell.BackgroundColor="#512BD4"
+             Shell.TitleColor="White"
+             >
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="24" Margin="24 ">
+            <Border Stroke="LightGray" Padding="16" >
+                <VerticalStackLayout Spacing="8">
+                    <Label FontSize="Small" Text="Peso en kilogramos"></Label>
+                        <Entry x:Name="PesoEntry" FontSize="Small" ></Entry>
+                    <Label FontSize="Small"  Text="Estatura en metros"></Label>
+                        <Entry x:Name="EstaturaEntry" FontSize="Small" ></Entry>
+                </VerticalStackLayout>
+            </Border>
+
+
+            <HorizontalStackLayout Spacing="24" HorizontalOptions="Center">
+                <Button Clicked="OnCalcularButtonClicked" FontSize="Small"  Text="Calcular" ></Button>
+                <Button Clicked="OnLimpiarButtonClicked" FontSize="Small"  Text="Limpiar"></Button>
+            </HorizontalStackLayout>
+
+            <Border  Stroke="LightGray" Padding="16">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"></RoundRectangle>
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="4" >
+
+                    <Label FontSize="Small"  Text="El índice de masa corporal de la persona es:"></Label>
+
+                    <Label x:Name="ImcLabel" HorizontalOptions="Center" FontSize="Medium" FontAttributes="Bold" Text="24.1234"></Label>
+
+                    <Label FontSize="Small"  Text="La situacion nutricional de la persona es:"></Label>
+
+                    <Label HorizontalOptions="Center"  FontSize="Medium" FontAttributes="Bold" Text="Peso normal" x:Name="SituacionNutricionallabel"></Label>
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

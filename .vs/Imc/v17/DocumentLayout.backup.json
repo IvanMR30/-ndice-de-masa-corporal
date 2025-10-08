@@ -1,9 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\",
+  "WorkspaceRootPath": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|c:\\users\\usuario\\downloads\\14.9\\imc\\imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|solutionrelative:imc.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.gui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|solutionrelative:imc.gui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|solutionrelative:imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -14,24 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\Imc.console\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.console\\Program.cs",
               "RelativeDocumentMoniker": "Imc.console\\Program.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Downloads\\14.9\\Imc\\Imc.console\\Program.cs",
+              "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.console\\Program.cs",
               "RelativeToolTip": "Imc.console\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-03T02:57:17.229Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Imc.Gui\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml.cs*",
+              "RelativeToolTip": "Imc.Gui\\MainPage.xaml.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:37:44.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Imc.Gui\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml*",
+              "RelativeToolTip": "Imc.Gui\\MainPage.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-03T16:35:10.183Z",
+              "EditorCaption": ""
             }
           ]
         }
