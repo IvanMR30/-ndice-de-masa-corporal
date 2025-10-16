@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|solutionrelative:imc.gui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{754E337A-F3BC-4C07-B2A3-6A7888B2931F}|Imc.console\\Imc.console.csproj|solutionrelative:imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BB8FC287-8C23-4EB6-AD09-0F904282D591}|Imc.Model\\Imc.Model.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.model\\indicedemasacorporallib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8FC287-8C23-4EB6-AD09-0F904282D591}|Imc.Model\\Imc.Model.csproj|solutionrelative:imc.model\\indicedemasacorporallib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D9115237-5CDF-4457-85DC-30E3B9857957}|Imc.Gui\\Imc.Gui.csproj|solutionrelative:imc.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{3297E445-38DF-4B56-BCA0-3103BAF80247}|Imc.console\\Imc.console.csproj|c:\\users\\crack\\downloads\\evidencia\\imc consola\\-ndice-de-masa-corporal\\imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3297E445-38DF-4B56-BCA0-3103BAF80247}|Imc.console\\Imc.console.csproj|solutionrelative:imc.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,19 +22,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.console\\Program.cs",
               "RelativeDocumentMoniker": "Imc.console\\Program.cs",
               "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.console\\Program.cs",
               "RelativeToolTip": "Imc.console\\Program.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAAADUAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T02:57:17.229Z",
+              "WhenOpened": "2025-10-16T01:51:31.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndiceDeMasaCorporalLib.cs",
+              "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Model\\IndiceDeMasaCorporalLib.cs",
+              "RelativeDocumentMoniker": "Imc.Model\\IndiceDeMasaCorporalLib.cs",
+              "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Model\\IndiceDeMasaCorporalLib.cs",
+              "RelativeToolTip": "Imc.Model\\IndiceDeMasaCorporalLib.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T01:31:06.387Z",
               "EditorCaption": ""
             },
             {
@@ -45,22 +58,9 @@
               "RelativeDocumentMoniker": "Imc.Gui\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml.cs",
               "RelativeToolTip": "Imc.Gui\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCEAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T16:37:44.112Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml",
-              "RelativeDocumentMoniker": "Imc.Gui\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\crack\\Downloads\\Evidencia\\Imc consola\\-ndice-de-masa-corporal\\Imc.Gui\\MainPage.xaml",
-              "RelativeToolTip": "Imc.Gui\\MainPage.xaml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-03T16:35:10.183Z",
+              "WhenOpened": "2025-10-16T01:26:34.573Z",
               "EditorCaption": ""
             }
           ]
